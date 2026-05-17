@@ -1,0 +1,51 @@
+Starting GPU stress test: GPUs=0,1, seconds=305, N=32768, precision=tf32, batch=16
+GPU 0 start: NVIDIA A800 80GB PCIe, precision=tf32, N=32768, memory=12 GiB
+GPU 1 start: NVIDIA A800 80GB PCIe, precision=tf32, N=32768, memory=12 GiB
+GPU 0 progress: 19.50 s, iters=32, window=115.49 TFLOPS
+GPU 1 progress: 19.75 s, iters=32, window=114.02 TFLOPS
+GPU 0 progress: 39.15 s, iters=64, window=114.56 TFLOPS
+GPU 1 progress: 39.67 s, iters=64, window=113.02 TFLOPS
+GPU 1 progress: 49.68 s, iters=80, window=112.48 TFLOPS
+GPU 0 progress: 58.92 s, iters=96, window=113.94 TFLOPS
+GPU 1 progress: 59.74 s, iters=96, window=111.96 TFLOPS
+GPU 1 progress: 69.82 s, iters=112, window=111.71 TFLOPS
+GPU 0 progress: 78.76 s, iters=128, window=113.46 TFLOPS
+GPU 1 progress: 79.90 s, iters=128, window=111.71 TFLOPS
+GPU 1 progress: 90.00 s, iters=144, window=111.49 TFLOPS
+GPU 0 progress: 98.68 s, iters=160, window=113.08 TFLOPS
+GPU 1 progress: 100.11 s, iters=160, window=111.30 TFLOPS
+GPU 1 progress: 110.24 s, iters=176, window=111.18 TFLOPS
+GPU 0 progress: 118.62 s, iters=192, window=112.92 TFLOPS
+GPU 1 progress: 120.35 s, iters=192, window=111.35 TFLOPS
+GPU 1 progress: 130.49 s, iters=208, window=111.05 TFLOPS
+GPU 0 progress: 138.45 s, iters=224, window=113.54 TFLOPS
+GPU 1 progress: 140.63 s, iters=224, window=110.96 TFLOPS
+GPU 1 progress: 150.79 s, iters=240, window=110.89 TFLOPS
+GPU 0 progress: 158.30 s, iters=256, window=113.43 TFLOPS
+GPU 1 progress: 160.95 s, iters=256, window=110.75 TFLOPS
+GPU 1 progress: 171.10 s, iters=272, window=110.91 TFLOPS
+GPU 0 progress: 178.17 s, iters=288, window=113.34 TFLOPS
+GPU 1 progress: 181.26 s, iters=288, window=110.85 TFLOPS
+GPU 1 progress: 191.43 s, iters=304, window=110.74 TFLOPS
+GPU 0 progress: 198.02 s, iters=320, window=113.45 TFLOPS
+GPU 1 progress: 201.60 s, iters=320, window=110.71 TFLOPS
+GPU 1 progress: 211.75 s, iters=336, window=110.94 TFLOPS
+GPU 0 progress: 217.85 s, iters=352, window=113.54 TFLOPS
+GPU 1 progress: 221.91 s, iters=352, window=110.79 TFLOPS
+GPU 1 progress: 232.05 s, iters=368, window=111.04 TFLOPS
+GPU 0 progress: 237.70 s, iters=384, window=113.47 TFLOPS
+GPU 1 progress: 242.19 s, iters=384, window=111.00 TFLOPS
+GPU 1 progress: 252.34 s, iters=400, window=110.94 TFLOPS
+GPU 0 progress: 257.49 s, iters=416, window=113.77 TFLOPS
+GPU 1 progress: 262.49 s, iters=416, window=110.98 TFLOPS
+GPU 1 progress: 272.62 s, iters=432, window=111.06 TFLOPS
+GPU 0 progress: 277.28 s, iters=448, window=113.77 TFLOPS
+GPU 1 progress: 282.77 s, iters=448, window=111.00 TFLOPS
+GPU 1 progress: 292.91 s, iters=464, window=111.01 TFLOPS
+GPU 0 progress: 297.08 s, iters=480, window=113.74 TFLOPS
+GPU 1 progress: 303.06 s, iters=480, window=110.97 TFLOPS
+
+Summary:
+  GPU 0: 113.70 TFLOPS, 496 GEMMs, 306.97 s
+  GPU 1: 111.45 TFLOPS, 496 GEMMs, 313.18 s
+  Total: 225.15 TFLOPS

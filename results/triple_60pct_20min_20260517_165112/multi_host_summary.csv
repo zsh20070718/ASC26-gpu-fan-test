@@ -1,0 +1,4 @@
+host,run_id,fan_duty_pct,duration_s,return_code,overtemp,max_gpu_temp_c,max_gpu_memory_temp_c,avg_gpu_power_w_sum,avg_gpu_util_pct,avg_latest_tflops_sum,latest_tflops_sum_max,avg_fan_rpm,sample_count,summary_file
+10.16.180.101,,,,255,,,,,,,,,,/mnt/beegfs/personal/fdusc/gpu-fan-test/results/triple_60pct_20min_20260517_165112/10.16.180.101/summary.csv
+10.16.180.102,,,,255,,,,,,,,,,/mnt/beegfs/personal/fdusc/gpu-fan-test/results/triple_60pct_20min_20260517_165112/10.16.180.102/summary.csv
+10.16.180.103,,,,255,,,,,,,,,,/mnt/beegfs/personal/fdusc/gpu-fan-test/results/triple_60pct_20min_20260517_165112/10.16.180.103/summary.csv

@@ -1,0 +1,9 @@
+Starting GPU stress test: GPUs=0,1, seconds=90, N=32768, precision=tf32, batch=16
+GPU 1 start: NVIDIA A800 80GB PCIe, precision=tf32, N=32768, memory=12 GiB
+GPU 0 start: NVIDIA A800 80GB PCIe, precision=tf32, N=32768, memory=12 GiB
+GPU 0 progress: 19.39 s, iters=32, window=116.13 TFLOPS
+GPU 1 progress: 19.70 s, iters=32, window=114.30 TFLOPS
+GPU 0 progress: 38.87 s, iters=64, window=115.61 TFLOPS
+GPU 1 progress: 39.52 s, iters=64, window=113.60 TFLOPS
+GPU 0 progress: 58.39 s, iters=96, window=115.36 TFLOPS
+GPU 1 progress: 59.40 s, iters=96, window=113.31 TFLOPS
